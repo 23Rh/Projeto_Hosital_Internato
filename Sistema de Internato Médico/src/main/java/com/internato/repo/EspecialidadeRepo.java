@@ -1,0 +1,1 @@
+package com.internato.repo; import org.springframework.data.jpa.repository.JpaRepository; import com.internato.model.Especialidade; public interface EspecialidadeRepo extends JpaRepository<Especialidade,Long>{}

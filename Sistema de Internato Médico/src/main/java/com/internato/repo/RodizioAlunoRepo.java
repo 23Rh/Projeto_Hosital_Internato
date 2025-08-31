@@ -1,0 +1,1 @@
+package com.internato.repo; import org.springframework.data.jpa.repository.JpaRepository; import com.internato.model.RodizioAluno; public interface RodizioAlunoRepo extends JpaRepository<RodizioAluno,Long>{ java.util.List<RodizioAluno> findByRodizioId(Long id); long countByRodizioId(Long id);}
